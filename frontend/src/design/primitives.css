@@ -2123,6 +2123,12 @@ html[data-theme='dark'] .settings-side-item.active {
 .cluster.top {
   align-items: flex-start;
 }
+/* Children of a stack are spaced by its gap alone; a paragraph's or list's
+   default margin would add to it. */
+.stack > * {
+  margin-top: 0;
+  margin-bottom: 0;
+}
 .card-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
@@ -2136,6 +2142,10 @@ html[data-theme='dark'] .settings-side-item.active {
    `fontSize: 12, color: var(--ink-3)` and its 0.75rem / ink-2 cousins. */
 .text-muted {
   color: var(--ink-3);
+}
+/* One step darker than muted: secondary copy that is still body text. */
+.text-soft {
+  color: var(--ink-2);
 }
 .text-sm {
   font-size: 12px;

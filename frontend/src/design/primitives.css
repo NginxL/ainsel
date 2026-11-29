@@ -2109,6 +2109,11 @@ html[data-theme='dark'] .settings-side-item.active {
 .cluster.gap-lg {
   gap: 16px;
 }
+/* The one child that takes the leftover width — a search box beside its
+   button — and still wraps below a usable minimum instead of squeezing. */
+.cluster > .grow {
+  flex: 1 1 200px;
+}
 .cluster.between {
   justify-content: space-between;
 }
@@ -2143,4 +2148,22 @@ html[data-theme='dark'] .settings-side-item.active {
 }
 .text-break {
   overflow-wrap: anywhere;
+}
+/* A titled group of fields inside a panel: the legend reads as a section label
+   and the browser's own fieldset border and inset go. `display: flex` on a
+   fieldset is why this is a `.stack` modifier rather than a separate class. */
+fieldset.stack {
+  border: 0;
+  padding: 0;
+  margin: 0;
+}
+fieldset.stack > legend {
+  padding: 0;
+  margin-bottom: 8px;
+  font-family: var(--mono);
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  font-size: 10px;
+  font-weight: 600;
+  color: var(--ink-3);
 }

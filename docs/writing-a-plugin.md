@@ -290,6 +290,21 @@ them instead of literals and your page works in dark mode for free. Prefix every
 class you emit with your plugin id (`hello-…`): your markup is mounted inside
 the console's DOM, and an unprefixed `.panel` belongs to somebody else.
 
+The one exception is the console's **layout classes**, which the console
+publishes for plugin pages so that no page lays itself out with inline styles
+(an inline `style` cannot follow the console's phone breakpoints):
+
+| Class | Use |
+|---|---|
+| `stack` (`gap-xs`, `gap-sm`, `gap-lg`) | Vertical flow with a fixed gap. On a `<fieldset>` it also drops the browser border and styles the `<legend>` as a section label. |
+| `cluster` (`gap-sm`, `gap-lg`, `between`, `end`, `top`) | Horizontal run that wraps. A child with `grow` takes the leftover width. |
+| `card-grid` (`wide`) | Cards that fill by minimum width, one column on a phone. |
+| `text-muted`, `text-sm`, `text-mono`, `text-strong`, `text-break` | Text tone and size. |
+
+The console's own `btn`, `input`, `field`, `field-label`, `field-hint`, `reg`
+and `reg-wrap` classes are equally fair to use. Keep your own prefixed class on
+the element too, so tests and your own selectors have a stable name.
+
 ## Backend API and the Scoped Credential
 
 `api.basePath` says you serve an API. Callers reach it at

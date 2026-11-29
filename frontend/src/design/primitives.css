@@ -2120,6 +2120,11 @@ html[data-theme='dark'] .settings-side-item.active {
 .cluster.end {
   justify-content: flex-end;
 }
+/* Equal-height children, for a row of panels or cards: `.cluster` centres by
+   default, which offsets the shorter one. */
+.cluster.stretch {
+  align-items: stretch;
+}
 .cluster.top {
   align-items: flex-start;
 }

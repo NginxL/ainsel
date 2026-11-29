@@ -2100,14 +2100,18 @@ html[data-theme='dark'] .settings-side-item.active {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 8px;
+  gap: 16px;
   min-width: 0;
 }
-.cluster.gap-sm {
+/* Same gap scale as .stack, so `gap-sm` means 8px in both directions. */
+.cluster.gap-xs {
   gap: 4px;
 }
+.cluster.gap-sm {
+  gap: 8px;
+}
 .cluster.gap-lg {
-  gap: 16px;
+  gap: 24px;
 }
 /* The one child that takes the leftover width — a search box beside its
    button — and still wraps below a usable minimum instead of squeezing. */

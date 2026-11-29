@@ -297,7 +297,7 @@ publishes for plugin pages so that no page lays itself out with inline styles
 | Class | Use |
 |---|---|
 | `stack` (`gap-xs`, `gap-sm`, `gap-lg`) | Vertical flow with a fixed gap. On a `<fieldset>` it also drops the browser border and styles the `<legend>` as a section label. |
-| `cluster` (`gap-sm`, `gap-lg`, `between`, `end`, `top`, `stretch`) | Horizontal run that wraps; centred unless `top` or `stretch`. A child with `grow` takes the leftover width. |
+| `cluster` (`gap-xs`, `gap-sm`, `gap-lg`, `between`, `end`, `top`, `stretch`) | Horizontal run that wraps, on the same gap scale as `stack` (4/8/16/24px); centred unless `top` or `stretch`. A child with `grow` takes the leftover width. |
 | `card-grid` (`wide`) | Cards that fill by minimum width, one column on a phone. |
 | `measure`, `self-start`, `flush` | A 720px form column; a control that keeps its own width; no margin. |
 | `text-link` | A link in the console's signal colour (a bare `<a>` is browser blue). |

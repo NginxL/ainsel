@@ -299,7 +299,7 @@ publishes for plugin pages so that no page lays itself out with inline styles
 | `stack` (`gap-xs`, `gap-sm`, `gap-lg`) | Vertical flow with a fixed gap. On a `<fieldset>` it also drops the browser border and styles the `<legend>` as a section label. |
 | `cluster` (`gap-sm`, `gap-lg`, `between`, `end`, `top`) | Horizontal run that wraps. A child with `grow` takes the leftover width. |
 | `card-grid` (`wide`) | Cards that fill by minimum width, one column on a phone. |
-| `text-muted`, `text-sm`, `text-mono`, `text-strong`, `text-break` | Text tone and size. |
+| `text-muted`, `text-soft`, `text-sm`, `text-mono`, `text-strong`, `text-break` | Text tone and size. |
 
 The console's own `btn`, `input`, `field`, `field-label`, `field-hint`, `reg`
 and `reg-wrap` classes are equally fair to use. Keep your own prefixed class on

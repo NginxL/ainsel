@@ -300,6 +300,7 @@ publishes for plugin pages so that no page lays itself out with inline styles
 | `cluster` (`gap-sm`, `gap-lg`, `between`, `end`, `top`, `stretch`) | Horizontal run that wraps; centred unless `top` or `stretch`. A child with `grow` takes the leftover width. |
 | `card-grid` (`wide`) | Cards that fill by minimum width, one column on a phone. |
 | `measure`, `self-start`, `flush` | A 720px form column; a control that keeps its own width; no margin. |
+| `text-link` | A link in the console's signal colour (a bare `<a>` is browser blue). |
 | `text-muted`, `text-soft`, `text-sm`, `text-mono`, `text-strong`, `text-break` | Text tone and size. |
 
 The console's own `btn`, `input`, `field`, `field-label`, `field-hint`, `reg`

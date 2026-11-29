@@ -2165,6 +2165,16 @@ html[data-theme='dark'] .settings-side-item.active {
 .text-soft {
   color: var(--ink-2);
 }
+/* Links in plugin pages: the console has no bare-anchor rule, so an unclassed
+   `<a>` is the browser's blue. */
+.text-link {
+  color: var(--signal-ink);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.text-link:hover {
+  color: var(--signal-deep);
+}
 .text-sm {
   font-size: 12px;
 }

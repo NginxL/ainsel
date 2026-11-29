@@ -2129,6 +2129,19 @@ html[data-theme='dark'] .settings-side-item.active {
   margin-top: 0;
   margin-bottom: 0;
 }
+/* A form column: single-line inputs stretch to their container, and on a wide
+   screen that is 1200px of text box for a hostname. */
+.measure {
+  max-width: 720px;
+}
+/* A control that keeps its own width in a grid or stack, instead of stretching. */
+.self-start {
+  align-self: start;
+  justify-self: start;
+}
+.flush {
+  margin: 0;
+}
 .card-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));

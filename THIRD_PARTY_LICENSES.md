@@ -16,7 +16,7 @@ Apache-2.0 election) are recorded in [NOTICE](NOTICE).
 
 ## Node.js - frontend and docs-site (pnpm workspace)
 
-131 packages.
+130 packages.
 
 | Package | Version | License | License texts |
 | --- | --- | --- | --- |
@@ -58,7 +58,7 @@ Apache-2.0 election) are recorded in [NOTICE](NOTICE).
 | `@types/d3-random` | 3.0.4 | MIT | [LICENSE](LICENSES/@types+d3-random@3.0.4/LICENSE) |
 | `@types/d3-scale` | 4.0.9 | MIT | [LICENSE](LICENSES/@types+d3-scale@4.0.9/LICENSE) |
 | `@types/d3-scale-chromatic` | 3.1.0 | MIT | [LICENSE](LICENSES/@types+d3-scale-chromatic@3.1.0/LICENSE) |
-| `@types/d3-selection` | 3.0.12 | MIT | [LICENSE](LICENSES/@types+d3-selection@3.0.12/LICENSE) |
+| `@types/d3-selection` | 3.0.13 | MIT | [LICENSE](LICENSES/@types+d3-selection@3.0.13/LICENSE) |
 | `@types/d3-shape` | 3.2.0 | MIT | [LICENSE](LICENSES/@types+d3-shape@3.2.0/LICENSE) |
 | `@types/d3-time` | 3.0.4 | MIT | [LICENSE](LICENSES/@types+d3-time@3.0.4/LICENSE) |
 | `@types/d3-time-format` | 4.0.3 | MIT | [LICENSE](LICENSES/@types+d3-time-format@4.0.3/LICENSE) |
@@ -74,63 +74,63 @@ Apache-2.0 election) are recorded in [NOTICE](NOTICE).
 | `cookie` | 1.1.1 | MIT | [LICENSE](LICENSES/cookie@1.1.1/LICENSE) |
 | `cose-base` | 1.0.3 | MIT | [LICENSE](LICENSES/cose-base@1.0.3/LICENSE) |
 | `csstype` | 3.2.3 | MIT | [LICENSE](LICENSES/csstype@3.2.3/LICENSE) |
-| `cytoscape` | 3.34.3 | MIT | [LICENSE](LICENSES/cytoscape@3.34.3/LICENSE), [license-update.mjs](LICENSES/cytoscape@3.34.3/license-update.mjs) |
+| `cytoscape` | 3.35.0 | MIT | [LICENSE](LICENSES/cytoscape@3.35.0/LICENSE), [license-update.mjs](LICENSES/cytoscape@3.35.0/license-update.mjs) |
 | `cytoscape-cose-bilkent` | 4.1.0 | MIT | [LICENSE](LICENSES/cytoscape-cose-bilkent@4.1.0/LICENSE) |
 | `cytoscape-fcose` | 2.2.0 | MIT | [LICENSE](LICENSES/cytoscape-fcose@2.2.0/LICENSE) |
-| `d3` | 7.9.0 | ISC | [LICENSE](LICENSES/d3@7.9.0/LICENSE) |
+| `d3` | 7.9.2 | ISC | [LICENSE](LICENSES/d3@7.9.2/LICENSE) |
 | `d3-array` | 2.12.1 | BSD-3-Clause | [LICENSE](LICENSES/d3-array@2.12.1/LICENSE) |
-| `d3-array` | 3.2.4 | ISC | [LICENSE](LICENSES/d3-array@3.2.4/LICENSE) |
-| `d3-axis` | 3.0.0 | ISC | [LICENSE](LICENSES/d3-axis@3.0.0/LICENSE) |
-| `d3-brush` | 3.0.0 | ISC | [LICENSE](LICENSES/d3-brush@3.0.0/LICENSE) |
-| `d3-chord` | 3.0.1 | ISC | [LICENSE](LICENSES/d3-chord@3.0.1/LICENSE) |
-| `d3-color` | 3.1.0 | ISC | [LICENSE](LICENSES/d3-color@3.1.0/LICENSE) |
-| `d3-contour` | 4.0.2 | ISC | [LICENSE](LICENSES/d3-contour@4.0.2/LICENSE) |
-| `d3-delaunay` | 6.0.4 | ISC | [LICENSE](LICENSES/d3-delaunay@6.0.4/LICENSE) |
-| `d3-dispatch` | 3.0.1 | ISC | [LICENSE](LICENSES/d3-dispatch@3.0.1/LICENSE) |
-| `d3-drag` | 3.0.0 | ISC | [LICENSE](LICENSES/d3-drag@3.0.0/LICENSE) |
-| `d3-dsv` | 3.0.1 | ISC | [LICENSE](LICENSES/d3-dsv@3.0.1/LICENSE) |
-| `d3-ease` | 3.0.1 | BSD-3-Clause | [LICENSE](LICENSES/d3-ease@3.0.1/LICENSE) |
-| `d3-fetch` | 3.0.1 | ISC | [LICENSE](LICENSES/d3-fetch@3.0.1/LICENSE) |
-| `d3-force` | 3.0.0 | ISC | [LICENSE](LICENSES/d3-force@3.0.0/LICENSE) |
-| `d3-format` | 3.1.2 | ISC | [LICENSE](LICENSES/d3-format@3.1.2/LICENSE) |
-| `d3-geo` | 3.1.1 | ISC | [LICENSE](LICENSES/d3-geo@3.1.1/LICENSE) |
-| `d3-hierarchy` | 3.1.2 | ISC | [LICENSE](LICENSES/d3-hierarchy@3.1.2/LICENSE) |
-| `d3-interpolate` | 3.0.1 | ISC | [LICENSE](LICENSES/d3-interpolate@3.0.1/LICENSE) |
+| `d3-array` | 3.2.5 | ISC | [LICENSE](LICENSES/d3-array@3.2.5/LICENSE) |
+| `d3-axis` | 3.0.1 | ISC | [LICENSE](LICENSES/d3-axis@3.0.1/LICENSE) |
+| `d3-brush` | 3.0.1 | ISC | [LICENSE](LICENSES/d3-brush@3.0.1/LICENSE) |
+| `d3-chord` | 3.0.2 | ISC | [LICENSE](LICENSES/d3-chord@3.0.2/LICENSE) |
+| `d3-color` | 3.1.1 | ISC | [LICENSE](LICENSES/d3-color@3.1.1/LICENSE) |
+| `d3-contour` | 4.0.3 | ISC | [LICENSE](LICENSES/d3-contour@4.0.3/LICENSE) |
+| `d3-delaunay` | 6.0.6 | ISC | [LICENSE](LICENSES/d3-delaunay@6.0.6/LICENSE) |
+| `d3-dispatch` | 3.0.2 | ISC | [LICENSE](LICENSES/d3-dispatch@3.0.2/LICENSE) |
+| `d3-drag` | 3.0.1 | ISC | [LICENSE](LICENSES/d3-drag@3.0.1/LICENSE) |
+| `d3-dsv` | 3.0.2 | ISC | [LICENSE](LICENSES/d3-dsv@3.0.2/LICENSE) |
+| `d3-ease` | 3.0.2 | BSD-3-Clause | [LICENSE](LICENSES/d3-ease@3.0.2/LICENSE) |
+| `d3-fetch` | 3.0.2 | ISC | [LICENSE](LICENSES/d3-fetch@3.0.2/LICENSE) |
+| `d3-force` | 3.0.1 | ISC | [LICENSE](LICENSES/d3-force@3.0.1/LICENSE) |
+| `d3-format` | 3.1.3 | ISC | [LICENSE](LICENSES/d3-format@3.1.3/LICENSE) |
+| `d3-geo` | 3.1.2 | ISC | [LICENSE](LICENSES/d3-geo@3.1.2/LICENSE) |
+| `d3-hierarchy` | 3.1.3 | ISC | [LICENSE](LICENSES/d3-hierarchy@3.1.3/LICENSE) |
+| `d3-interpolate` | 3.0.2 | ISC | [LICENSE](LICENSES/d3-interpolate@3.0.2/LICENSE) |
 | `d3-path` | 1.0.9 | BSD-3-Clause | [LICENSE](LICENSES/d3-path@1.0.9/LICENSE) |
-| `d3-path` | 3.1.0 | ISC | [LICENSE](LICENSES/d3-path@3.1.0/LICENSE) |
-| `d3-polygon` | 3.0.1 | ISC | [LICENSE](LICENSES/d3-polygon@3.0.1/LICENSE) |
-| `d3-quadtree` | 3.0.1 | ISC | [LICENSE](LICENSES/d3-quadtree@3.0.1/LICENSE) |
-| `d3-random` | 3.0.1 | ISC | [LICENSE](LICENSES/d3-random@3.0.1/LICENSE) |
+| `d3-path` | 3.1.1 | ISC | [LICENSE](LICENSES/d3-path@3.1.1/LICENSE) |
+| `d3-polygon` | 3.0.2 | ISC | [LICENSE](LICENSES/d3-polygon@3.0.2/LICENSE) |
+| `d3-quadtree` | 3.0.2 | ISC | [LICENSE](LICENSES/d3-quadtree@3.0.2/LICENSE) |
+| `d3-random` | 3.0.2 | ISC | [LICENSE](LICENSES/d3-random@3.0.2/LICENSE) |
 | `d3-sankey` | 0.12.3 | BSD-3-Clause | [LICENSE](LICENSES/d3-sankey@0.12.3/LICENSE) |
-| `d3-scale` | 4.0.2 | ISC | [LICENSE](LICENSES/d3-scale@4.0.2/LICENSE) |
-| `d3-scale-chromatic` | 3.1.0 | ISC | [LICENSE](LICENSES/d3-scale-chromatic@3.1.0/LICENSE) |
-| `d3-selection` | 3.0.0 | ISC | [LICENSE](LICENSES/d3-selection@3.0.0/LICENSE) |
+| `d3-scale` | 4.0.3 | ISC | [LICENSE](LICENSES/d3-scale@4.0.3/LICENSE) |
+| `d3-scale-chromatic` | 3.1.1 | ISC | [LICENSE](LICENSES/d3-scale-chromatic@3.1.1/LICENSE) |
+| `d3-selection` | 3.0.1 | ISC | [LICENSE](LICENSES/d3-selection@3.0.1/LICENSE) |
 | `d3-shape` | 1.3.7 | BSD-3-Clause | [LICENSE](LICENSES/d3-shape@1.3.7/LICENSE) |
-| `d3-shape` | 3.2.0 | ISC | [LICENSE](LICENSES/d3-shape@3.2.0/LICENSE) |
-| `d3-time` | 3.1.0 | ISC | [LICENSE](LICENSES/d3-time@3.1.0/LICENSE) |
-| `d3-time-format` | 4.1.0 | ISC | [LICENSE](LICENSES/d3-time-format@4.1.0/LICENSE) |
-| `d3-timer` | 3.0.1 | ISC | [LICENSE](LICENSES/d3-timer@3.0.1/LICENSE) |
-| `d3-transition` | 3.0.1 | ISC | [LICENSE](LICENSES/d3-transition@3.0.1/LICENSE) |
-| `d3-zoom` | 3.0.0 | ISC | [LICENSE](LICENSES/d3-zoom@3.0.0/LICENSE) |
+| `d3-shape` | 3.2.1 | ISC | [LICENSE](LICENSES/d3-shape@3.2.1/LICENSE) |
+| `d3-time` | 3.1.1 | ISC | [LICENSE](LICENSES/d3-time@3.1.1/LICENSE) |
+| `d3-time-format` | 4.1.1 | ISC | [LICENSE](LICENSES/d3-time-format@4.1.1/LICENSE) |
+| `d3-timer` | 3.0.2 | ISC | [LICENSE](LICENSES/d3-timer@3.0.2/LICENSE) |
+| `d3-transition` | 3.0.2 | ISC | [LICENSE](LICENSES/d3-transition@3.0.2/LICENSE) |
+| `d3-zoom` | 3.0.1 | ISC | [LICENSE](LICENSES/d3-zoom@3.0.1/LICENSE) |
 | `dagre-d3-es` | 7.0.14 | MIT | [LICENSE.md](LICENSES/dagre-d3-es@7.0.14/LICENSE.md) |
 | `dayjs` | 1.11.23 | MIT | [LICENSE](LICENSES/dayjs@1.11.23/LICENSE) |
 | `delaunator` | 5.1.0 | ISC | [LICENSE](LICENSES/delaunator@5.1.0/LICENSE) |
 | `dompurify` | 3.4.17 | (MPL-2.0 OR Apache-2.0) — Apache-2.0 elected (see NOTICE) | [LICENSE](LICENSES/dompurify@3.4.17/LICENSE), [LICENSE-MPL](LICENSES/dompurify@3.4.17/LICENSE-MPL) |
-| `elkjs` | 0.9.3 | EPL-2.0 | [LICENSE.md](LICENSES/elkjs@0.9.3/LICENSE.md) |
-| `es-toolkit` | 1.52.0 | MIT | [LICENSE](LICENSES/es-toolkit@1.52.0/LICENSE), [NOTICE](LICENSES/es-toolkit@1.52.0/NOTICE) |
+| `elkjs` | 0.12.2 | EPL-2.0 OR GPL-3.0-or-later | [LICENSE.md](LICENSES/elkjs@0.12.2/LICENSE.md) |
+| `es-toolkit` | 1.53.2 | MIT | [LICENSE](LICENSES/es-toolkit@1.53.2/LICENSE), [NOTICE](LICENSES/es-toolkit@1.53.2/NOTICE) |
 | `hachure-fill` | 0.5.2 | MIT | [LICENSE](LICENSES/hachure-fill@0.5.2/LICENSE) |
 | `iconv-lite` | 0.6.3 | MIT | [LICENSE](LICENSES/iconv-lite@0.6.3/LICENSE) |
 | `import-meta-resolve` | 4.2.0 | MIT | [license](LICENSES/import-meta-resolve@4.2.0/license) |
 | `internmap` | 1.0.1 | ISC | [LICENSE](LICENSES/internmap@1.0.1/LICENSE) |
 | `jwt-decode` | 4.0.0 | MIT | [LICENSE](LICENSES/jwt-decode@4.0.0/LICENSE) |
-| `katex` | 0.16.47 | MIT | [LICENSE](LICENSES/katex@0.16.47/LICENSE) |
+| `katex` | 0.18.10 | MIT | [LICENSE](LICENSES/katex@0.18.10/LICENSE) |
 | `khroma` | 2.1.0 | MIT | [license](LICENSES/khroma@2.1.0/license) |
 | `layout-base` | 1.0.2 | MIT | [LICENSE](LICENSES/layout-base@1.0.2/LICENSE) |
 | `lodash-es` | 4.18.1 | MIT | [LICENSE](LICENSES/lodash-es@4.18.1/LICENSE) |
 | `marked` | 16.4.2 | MIT | [LICENSE.md](LICENSES/marked@16.4.2/LICENSE.md) |
-| `mermaid` | 12.1.0 | MIT | [LICENSE](LICENSES/mermaid@12.1.0/LICENSE) |
+| `mermaid` | 12.4.1 | MIT | [LICENSE](LICENSES/mermaid@12.4.1/LICENSE) |
 | `oidc-client-ts` | 3.5.0 | Apache-2.0 | [LICENSE](LICENSES/oidc-client-ts@3.5.0/LICENSE) |
-| `package-manager-detector` | 1.9.0 | MIT | [LICENSE](LICENSES/package-manager-detector@1.9.0/LICENSE) |
+| `package-manager-detector` | 1.10.0 | MIT | [LICENSE](LICENSES/package-manager-detector@1.10.0/LICENSE) |
 | `path-data-parser` | 0.1.0 | MIT | [LICENSE](LICENSES/path-data-parser@0.1.0/LICENSE) |
 | `points-on-curve` | 0.2.0 | MIT | [LICENSE](LICENSES/points-on-curve@0.2.0/LICENSE) |
 | `points-on-path` | 0.2.1 | MIT | [LICENSE](LICENSES/points-on-path@0.2.1/LICENSE) |
@@ -138,18 +138,17 @@ Apache-2.0 election) are recorded in [NOTICE](NOTICE).
 | `react-dom` | 19.3.0 | MIT | [LICENSE](LICENSES/react-dom@19.3.0/LICENSE) |
 | `react-hook-form` | 7.89.0 | MIT | [LICENSE](LICENSES/react-hook-form@7.89.0/LICENSE) |
 | `react-oidc-context` | 3.3.1 | MIT | [LICENSE](LICENSES/react-oidc-context@3.3.1/LICENSE) |
-| `react-router` | 7.18.4 | MIT | [LICENSE.md](LICENSES/react-router@7.18.4/LICENSE.md) |
-| `react-router-dom` | 7.18.4 | MIT | [LICENSE.md](LICENSES/react-router-dom@7.18.4/LICENSE.md) |
+| `react-router` | 7.18.7 | MIT | [LICENSE.md](LICENSES/react-router@7.18.7/LICENSE.md) |
+| `react-router-dom` | 7.18.7 | MIT | [LICENSE.md](LICENSES/react-router-dom@7.18.7/LICENSE.md) |
 | `robust-predicates` | 3.0.3 | Unlicense | [LICENSE](LICENSES/robust-predicates@3.0.3/LICENSE) |
 | `roughjs` | 4.6.6 | MIT | [LICENSE](LICENSES/roughjs@4.6.6/LICENSE) |
 | `rw` | 1.3.3 | BSD-3-Clause | [LICENSE](LICENSES/rw@1.3.3/LICENSE) |
 | `safer-buffer` | 2.1.2 | MIT | [LICENSE](LICENSES/safer-buffer@2.1.2/LICENSE) |
 | `scheduler` | 0.28.0 | MIT | [LICENSE](LICENSES/scheduler@0.28.0/LICENSE) |
-| `set-cookie-parser` | 2.7.2 | MIT | [LICENSE](LICENSES/set-cookie-parser@2.7.2/LICENSE) |
+| `set-cookie-parser` | 2.7.3 | MIT | [LICENSE](LICENSES/set-cookie-parser@2.7.3/LICENSE) |
 | `stylis` | 4.4.0 | MIT | [LICENSE](LICENSES/stylis@4.4.0/LICENSE) |
-| `tinyexec` | 1.3.1 | MIT | [LICENSE](LICENSES/tinyexec@1.3.1/LICENSE) |
+| `tinyexec` | 1.4.0 | MIT | [LICENSE](LICENSES/tinyexec@1.4.0/LICENSE) |
 | `ts-dedent` | 2.3.0 | MIT | [LICENSE](LICENSES/ts-dedent@2.3.0/LICENSE) |
-| `uuid` | 14.0.3 | MIT | [LICENSE.md](LICENSES/uuid@14.0.3/LICENSE.md) |
 | `zod` | 4.6.7 | MIT | [LICENSE](LICENSES/zod@4.6.7/LICENSE) |
 
 ## Node.js - pi runtime extensions (pi/pi-extensions)

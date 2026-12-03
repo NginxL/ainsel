@@ -24,8 +24,12 @@ export function ForcedPasswordChange() {
 
   if (!auth.ready) return null
   // Only local accounts have a hub-managed password. OIDC passwords belong to
-  // the IdP, and 'none' mode has no accounts at all.
-  if (auth.mode !== 'local') return <Navigate to="/dashboard" replace />
+  // the IdP, and 'none' mode has no accounts at all. 'oidc+local' keeps local
+  // accounts, and RequireAuth sends a flagged one here in that mode too —
+  // redirecting it away again would loop the two routes forever.
+  if (auth.mode !== 'local' && auth.mode !== 'oidc+local') {
+    return <Navigate to="/dashboard" replace />
+  }
   if (!auth.token) return <Navigate to="/login" replace />
   if (!auth.user?.mustChangePassword) return <Navigate to="/dashboard" replace />
 

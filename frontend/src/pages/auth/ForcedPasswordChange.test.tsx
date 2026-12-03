@@ -190,4 +190,23 @@ describe('ForcedPasswordChange', () => {
     renderScreen()
     expect(screen.getByText('login')).toBeInTheDocument()
   })
+
+  it('asks a flagged local account for a new password in oidc+local mode', async () => {
+    // RequireAuth sends a flagged account here in every mode. Bouncing it back
+    // to /dashboard in oidc+local made the two redirect into each other until
+    // the browser refused further history.replaceState calls.
+    window.__AINSEL_CONFIG__ = { ...LOCAL_CFG, authMode: 'oidc+local' }
+    localStorage.setItem('ainsel.activeMethod', 'local')
+    seedLocalSession({
+      sub: 'local:dpinsel',
+      username: 'dpinsel',
+      isAdmin: true,
+      mustChangePassword: true,
+    })
+    renderScreen()
+    expect(
+      await screen.findByText(/your password was issued by an administrator/),
+    ).toBeInTheDocument()
+    expect(screen.queryByText('console')).not.toBeInTheDocument()
+  })
 })
